@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://docs.zeno.observer/sitemap.xml
+Sitemap: https://docs.zeno.observer/bronto-ui/sitemap.xml
+Sitemap: https://docs.zeno.observer/bronto-annotations/sitemap.xml
+Sitemap: https://docs.zeno.observer/bronto-visual-models/sitemap.xml
+Sitemap: https://docs.zeno.observer/vaultwarden-eso-provider/sitemap.xml
+Sitemap: https://docs.zeno.observer/riscontro/sitemap.xml
